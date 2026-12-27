@@ -5,20 +5,11 @@ function BookReservation() {
     const navigate = useNavigate();
 
     return (
-        <section
-            className="book-reservation"
-            style={{ backgroundImage: `url(${orderHero})` }}
-        >
+        <section className="book-reservation" style={{ backgroundImage: `url(${orderHero})` }} >
             <div>
                 <h2>CRAVING THE FULL EXPERIENCE?</h2>
-
-                <p>
-                    Book a table and enjoy Ember & Oak in person.
-                </p>
-
-                <button onClick={() => navigate("/reservations")}>
-                    BOOK A TABLE
-                </button>
+                <p>Book a table and enjoy Ember & Oak in person.</p>
+                <button onClick={() => navigate("/reservations")}>BOOK A TABLE</button>
             </div>
         </section>
     );
